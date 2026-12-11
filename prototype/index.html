@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FIRST ORBIT · Wireframes v0.1</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="showroom-page">
+  <header class="showroom-head">
+    <p class="kicker">FIRST ORBIT · WIREFRAMES v0.1</p>
+    <h1>三个核心界面，先看信息架构和视觉方向。</h1>
+    <p>
+      浅色底 + 黑/荧光绿/淡紫卡片 + 大圆角 + 药丸按钮；全部结构尺寸按 8px 网格，插图统一 1:1 正方形。
+      点击首页输入框进入“一句话组局”，确认理解卡片后进入匹配结果；匹配结果同时展示 1 个主推荐 + 3 个备选。
+    </p>
+  </header>
+
+  <main class="showroom">
+    <figure class="device-wrap">
+      <figcaption><strong>S02</strong> 首页 / 本周末 <span>4 个平行活动</span></figcaption>
+      <div class="device">
+        <iframe src="home.html" title="S02 首页"></iframe>
+      </div>
+    </figure>
+
+    <figure class="device-wrap">
+      <figcaption><strong>S03</strong> 一句话组局 <span>对话 + 理解卡片</span></figcaption>
+      <div class="device">
+        <iframe src="intent.html" title="S03 一句话组局"></iframe>
+      </div>
+    </figure>
+
+    <figure class="device-wrap">
+      <figcaption><strong>S05</strong> 匹配结果 <span>1 个主推荐 + 3 个备选</span></figcaption>
+      <div class="device">
+        <iframe src="match.html" title="S05 匹配结果"></iframe>
+      </div>
+    </figure>
+  </main>
+
+  <p class="flow-note">
+    <strong>怎么走：</strong>首页点击“这个周末，想怎么过？”输入框 → S03 AI 对话 → 选择片区/难度 → 点击“开始匹配” → S05 匹配结果。
+    顶部返回按钮可以回退；匹配结果里的“查看草案”“换一批”等未建页面会以 toast 提示下一步。
+  </p>
+</body>
+</html>
