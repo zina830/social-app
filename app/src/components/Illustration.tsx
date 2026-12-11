@@ -1,6 +1,6 @@
 import type { CSSProperties } from "react";
 
-export type IllustrationName = "jiuxi" | "sunset" | "tea" | "pagoda";
+export type IllustrationName = "jiuxi" | "sunset" | "tea" | "pagoda" | "map";
 export type IllustrationSize = 48 | 56 | 64 | 72 | 80 | 96 | 120;
 
 const ART: Record<IllustrationName, string> = {
@@ -76,6 +76,18 @@ const ART: Record<IllustrationName, string> = {
         <rect x="72" y="76" width="9" height="24"/>
         <rect x="84" y="70" width="7" height="30"/>
       </g>
+    </svg>`,
+  map: `
+    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect width="100" height="100" fill="#ECEEFB"/>
+      <path d="M0 28 Q20 16 40 28 T80 26 T100 32" stroke="#D9DCF7" stroke-width="12" fill="none" stroke-linecap="round"/>
+      <path d="M0 64 Q30 54 50 66 T100 60" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <path d="M8 100 C20 72 38 60 58 64 C78 68 86 44 100 40" stroke="#B3A6E3" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <circle cx="58" cy="52" r="18" fill="#C8F05A"/>
+      <circle cx="58" cy="52" r="6" fill="#4B2CB0"/>
+      <path d="M58 70 v16" stroke="#4B2CB0" stroke-width="4" stroke-linecap="round"/>
+      <rect x="12" y="12" width="24" height="8" rx="4" fill="#D9DCF7"/>
+      <rect x="66" y="80" width="22" height="8" rx="4" fill="#D9DCF7"/>
     </svg>`,
 };
 

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FIRST ORBIT · 行前确认</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="screen-page">
+  <div class="screen">
+    <div class="statusbar">
+      <span>9:41</span>
+      <div class="status-icons">
+        <svg width="18" height="11" viewBox="0 0 18 11" fill="none"><rect x="0" y="7" width="3" height="4" rx="1" fill="currentColor"/><rect x="5" y="5" width="3" height="6" rx="1" fill="currentColor"/><rect x="10" y="2.5" width="3" height="8.5" rx="1" fill="currentColor"/><rect x="15" y="0" width="3" height="11" rx="1" fill="currentColor"/></svg>
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="none"><path d="M8 10.5 1 3.9A10 10 0 0 1 15 3.9L8 10.5Z" fill="currentColor"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="1" y="1" width="20" height="10" rx="3" stroke="currentColor" stroke-width="1.2"/><rect x="3" y="3" width="16" height="6" rx="1.6" fill="currentColor"/><path d="M23 4.5v3a2 2 0 0 0 0-3Z" fill="currentColor"/></svg>
+      </div>
+    </div>
+
+    <header class="appbar">
+      <a class="icon-btn" href="group.html" aria-label="返回">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+      </a>
+      <div class="grow">
+        <h1>行前确认</h1>
+        <p class="sub">周六 14:00 · 请提前 10 分钟到</p>
+      </div>
+      <a class="icon-btn" href="safety.html" aria-label="安全中心">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 3 20 6v6c0 5-8 9-8 9S4 17 4 12V6l8-3Z"/></svg>
+      </a>
+    </header>
+
+    <main class="content">
+      <section class="feature-card">
+        <span class="ds-illustration ds-illustration--lg" data-illustration="jiuxi" style="width:120px;height:120px;min-width:120px;"></span>
+        <h2>九溪十八涧 · 轻松徒步</h2>
+        <p>周六 14:00 · 九溪公交站集合</p>
+        <div class="feature-tags">
+          <span class="tag tag--soft">多云 15°</span>
+          <span class="tag tag--soft">5/6 人</span>
+        </div>
+      </section>
+
+      <section class="panel" style="margin-top:8px;">
+        <div class="row-between">
+          <span class="panel-sub">集合点</span>
+          <span class="list-title">九溪公交站</span>
+        </div>
+        <div class="row-between" style="margin-top:8px;">
+          <span class="panel-sub">路线</span>
+          <span class="list-title">九溪十八涧 · 5 km</span>
+        </div>
+        <div class="row-between" style="margin-top:8px;">
+          <span class="panel-sub">紧急联系人</span>
+          <span class="list-title">林悦 138****</span>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h3 class="panel-title">装备确认</h3>
+        <div class="check-list">
+          <div class="check-item is-checked"><span class="check-box"><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>运动鞋</div>
+          <div class="check-item is-checked"><span class="check-box"><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>水（至少 500 ml）</div>
+          <div class="check-item is-checked"><span class="check-box"><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>轻便外套</div>
+          <div class="check-item"><span class="check-box"><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>充电宝（可选）</div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h3 class="panel-title">安全提示</h3>
+        <div class="safety-tips">
+          <div class="safety-tip"><strong>·</strong><span>全程走成熟步道，不进入未开发区域。</span></div>
+          <div class="safety-tip"><strong>·</strong><span>如临时无法参加，请至少提前 24 小时在群里说明。</span></div>
+          <div class="safety-tip"><strong>·</strong><span>不适或想提前退出，随时告诉局主，不需要理由。</span></div>
+        </div>
+      </section>
+    </main>
+
+    <div class="bottom-actions">
+      <button class="ds-btn ds-btn--secondary" type="button" data-toast="演示：无法参加将释放名额">无法参加</button>
+      <a class="ds-btn ds-btn--primary" href="checkin.html">我会准时参加</a>
+    </div>
+
+    <div class="toast" id="toast"></div>
+  </div>
+
+  <script src="../design-system/illustrations.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

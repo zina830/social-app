@@ -151,3 +151,31 @@
     height: 100%;
   }
 }
+
+/* ---------- full flow overview ---------- */
+
+.flow-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 406px);
+  gap: 32px 24px;
+  justify-content: center;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.flow-grid .device-wrap {
+  margin: 0;
+}
+
+@media (max-width: 1280px) {
+  .flow-grid {
+    grid-template-columns: repeat(2, 406px);
+  }
+}
+
+@media (max-width: 900px) {
+  .flow-grid {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+}

@@ -66,6 +66,20 @@ HTML / 任意框架：
 | 底部导航 | `.bottom-nav`、`.nav-item`、`.nav-fab` |
 | Toast | `.toast`、`.toast.show` |
 | 空状态 | `.empty-state` + `.ds-illustration` |
+| 流程面板 | `.panel`、`.panel-title`、`.panel-sub`、`.feature-card`、`.feature-tags` |
+| 统计卡 | `.stat-grid`、`.stat-grid--3`、`.stat` |
+| 时间线 | `.timeline`、`.timeline-item`、`.timeline-time`、`.timeline-body` |
+| 清单 | `.check-list`、`.check-item`、`.check-box` |
+| 列表 | `.list`、`.list-item`、`.list-icon`、`.list-thumb`、`.list-body`、`.list-title`、`.list-sub`、`.list-chevron` |
+| 评分 | `.rating`、`.rating-btn` |
+| 状态 | `.status-chip`、`.status-chip--done`、`.status-chip--pending` |
+| 邀请进度 | `.invite-progress`、`.invite-number`、`.invite-meta`、`.candidate-list`、`.candidate-item` |
+| 活动群 | `.group-top`、`.group-head`、`.chat-card` |
+| 地图 | `.map-card` |
+| 记忆卡 | `.memory-card`、`.memory-art`、`.memory-stats`、`.memory-quote`、`.memory-people` |
+| 我的 / 信用 | `.profile-head`、`.credit-card`、`.credit-label`、`.credit-value`、`.credit-meta` |
+| 安全 | `.safety-hero`、`.safety-actions`、`.safety-tips`、`.safety-tip` |
+| 底部操作 | `.bottom-actions` |
 | 正方形插图 | `.ds-illustration`（默认 16px 圆角）、`.ds-illustration--lg`（24px 圆角） |
 
 ## 插图注入（演示）
@@ -77,7 +91,7 @@ HTML / 任意框架：
 <span class="alt-thumb" data-illustration="sunset"></span>
 ```
 
-可用 key：`jiuxi` / `sunset` / `tea` / `pagoda`。React 组件使用 `app/src/components/Illustration.tsx` 中的同源 SVG。
+可用 key：`jiuxi` / `sunset` / `tea` / `pagoda` / `map`。React 组件使用 `app/src/components/Illustration.tsx` 中的同源 SVG。
 
 ## 预览
 

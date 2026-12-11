@@ -12,6 +12,18 @@ document.querySelectorAll("[data-chip-group]").forEach(function (group) {
   });
 });
 
+// Rating groups: pick one score per question.
+document.querySelectorAll("[data-rating-group]").forEach(function (group) {
+  group.addEventListener("click", function (event) {
+    var button = event.target.closest(".rating-btn");
+    if (!button || !group.contains(button)) return;
+    group.querySelectorAll(".rating-btn").forEach(function (item) {
+      item.classList.remove("active");
+    });
+    button.classList.add("active");
+  });
+});
+
 // Toasts for actions that are not built as separate screens yet.
 document.querySelectorAll("[data-toast]").forEach(function (trigger) {
   trigger.addEventListener("click", function (event) {

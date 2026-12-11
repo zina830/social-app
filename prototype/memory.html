@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FIRST ORBIT · 记忆卡</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="screen-page">
+  <div class="screen">
+    <div class="statusbar">
+      <span>9:41</span>
+      <div class="status-icons">
+        <svg width="18" height="11" viewBox="0 0 18 11" fill="none"><rect x="0" y="7" width="3" height="4" rx="1" fill="currentColor"/><rect x="5" y="5" width="3" height="6" rx="1" fill="currentColor"/><rect x="10" y="2.5" width="3" height="8.5" rx="1" fill="currentColor"/><rect x="15" y="0" width="3" height="11" rx="1" fill="currentColor"/></svg>
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="none"><path d="M8 10.5 1 3.9A10 10 0 0 1 15 3.9L8 10.5Z" fill="currentColor"/></svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="1" y="1" width="20" height="10" rx="3" stroke="currentColor" stroke-width="1.2"/><rect x="3" y="3" width="16" height="6" rx="1.6" fill="currentColor"/><path d="M23 4.5v3a2 2 0 0 0 0-3Z" fill="currentColor"/></svg>
+      </div>
+    </div>
+
+    <header class="appbar">
+      <a class="icon-btn" href="feedback.html" aria-label="返回">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+      </a>
+      <div class="grow">
+        <h1>记忆卡</h1>
+        <p class="sub">12 月 13 日 · 九溪十八涧</p>
+      </div>
+      <button class="icon-btn" type="button" aria-label="分享" data-toast="已生成分享卡片">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg>
+      </button>
+    </header>
+
+    <main class="content">
+      <section class="memory-card">
+        <div class="memory-art">
+          <span class="ds-illustration ds-illustration--lg" data-illustration="jiuxi" style="width:120px;height:120px;min-width:120px;"></span>
+        </div>
+        <span class="memory-kicker">SATURDAY · 12.13</span>
+        <h2>九溪十八涧</h2>
+        <p class="memory-sub">5 个人一起走过的下午</p>
+        <div class="memory-stats">
+          <div class="memory-stat"><strong>5 km</strong><span>里程</span></div>
+          <div class="memory-stat"><strong>120 m</strong><span>爬升</span></div>
+          <div class="memory-stat"><strong>2.5 h</strong><span>耗时</span></div>
+        </div>
+        <p class="memory-quote">你们在溪边聊到了摄影、旅行和最近看的展。有人说，这是最近最放松的一个下午。</p>
+        <div class="memory-people">
+          <div class="avatars">
+            <span class="avatar" style="--av:#d9dcf7">悦</span>
+            <span class="avatar" style="--av:#c8f05a">序</span>
+            <span class="avatar" style="--av:#c9bff0">雨</span>
+            <span class="avatar" style="--av:#eceefb">知</span>
+            <span class="avatar" style="--av:#b5e63a">棠</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-head">
+        <h2>下次推荐</h2>
+        <span class="count">86%</span>
+      </div>
+
+      <div class="list">
+        <a class="list-item" href="match.html">
+          <span class="list-thumb" data-illustration="sunset"></span>
+          <div class="list-body">
+            <span class="list-title">宝石山日落线</span>
+            <span class="list-sub">周六 16:00 · 5/6 人 · 3.5 km</span>
+          </div>
+          <span class="list-chevron"><svg class="icon" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></span>
+        </a>
+      </div>
+
+      <section class="panel" style="margin-top:8px;">
+        <h3 class="panel-title">AI 更新了你的画像</h3>
+        <div class="feature-tags" style="justify-content:flex-start;">
+          <span class="tag tag--soft">更喜欢轻松路线</span>
+          <span class="tag tag--soft">摄影</span>
+          <span class="tag tag--soft">4–6 人</span>
+          <span class="tag tag--soft">周末下午</span>
+        </div>
+        <p class="panel-sub" style="margin-top:8px;">下次会优先推荐相似节奏的局，也会避开你不喜欢的活动。</p>
+      </section>
+    </main>
+
+    <div class="bottom-actions">
+      <a class="ds-btn ds-btn--secondary" href="me.html">查看我的</a>
+      <a class="ds-btn ds-btn--primary" href="home.html">返回首页</a>
+    </div>
+
+    <div class="toast" id="toast"></div>
+  </div>
+
+  <script src="../design-system/illustrations.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
