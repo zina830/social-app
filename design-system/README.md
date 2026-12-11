@@ -81,6 +81,8 @@ HTML / 任意框架：
 | 我的 / 信用 | `.profile-head`、`.credit-card`、`.credit-label`、`.credit-value`、`.credit-meta` |
 | 安全 | `.safety-hero`、`.safety-actions`、`.safety-tips`、`.safety-tip` |
 | 底部操作 | `.bottom-actions` |
+| 登录 / 表单 | `.auth-content`、`.auth-brand`、`.field`、`.field-input`、`.field-code`、`.agreement`、`.auth-note` |
+| 画像表单行 | `.form-row`、`.form-label`、`.form-value`、`.form-edit` |
 | 正方形插图 | `.ds-illustration`（默认 16px 圆角）、`.ds-illustration--lg`（24px 圆角） |
 
 ## 插图注入（演示）
