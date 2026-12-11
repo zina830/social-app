@@ -5,9 +5,9 @@
 .showroom-page {
   min-height: 100vh;
   background:
-    radial-gradient(circle at 18% 0%, #f4f4ff 0, rgba(244, 244, 255, 0) 38%),
-    radial-gradient(circle at 88% 10%, #eceefb 0, rgba(236, 238, 251, 0) 34%),
-    #d9dcf7;
+    radial-gradient(circle at 18% 0%, #d9d4f8 0, rgba(217, 212, 248, 0) 38%),
+    radial-gradient(circle at 88% 10%, #d0cbf4 0, rgba(208, 203, 244, 0) 34%),
+    #c9c4f2;
   padding: 46px 28px 70px;
   display: block;
 }
@@ -22,7 +22,7 @@
   font-size: 10px;
   font-weight: 800;
   letter-spacing: 2.2px;
-  color: #63559b;
+  color: #5f5f66;
 }
 
 .showroom-head h1 {
@@ -32,7 +32,7 @@
   line-height: 1.08;
   letter-spacing: -1.2px;
   font-weight: 800;
-  color: #35177f;
+  color: #141416;
 }
 
 .showroom-head p {
@@ -40,7 +40,7 @@
   max-width: 700px;
   font-size: 13px;
   line-height: 1.65;
-  color: #63559b;
+  color: #5f5f66;
 }
 
 .showroom {
@@ -64,20 +64,20 @@
   margin: 0 0 12px 6px;
   font-size: 12.5px;
   font-weight: 700;
-  color: #63559b;
+  color: #5f5f66;
 }
 
 .device-wrap figcaption strong {
   padding: 3px 7px;
   border-radius: 6px;
-  background: #4b2cb0;
-  color: #c8f05a;
+  background: #111113;
+  color: #c9f25c;
   font-size: 10px;
   letter-spacing: 0.5px;
 }
 
 .device-wrap figcaption span {
-  color: #8c84b5;
+  color: #8e8e96;
   font-size: 11.5px;
   font-weight: 500;
 }
@@ -90,7 +90,7 @@
   border-radius: 46px;
   background: #fff;
   box-shadow:
-    0 30px 60px rgba(53, 23, 127, 0.18),
+    0 30px 60px rgba(17, 17, 19, 0.16),
     0 2px 0 rgba(255, 255, 255, 0.8) inset;
   overflow: hidden;
 }
@@ -101,7 +101,7 @@
   border: 0;
   border-radius: 37px;
   display: block;
-  background: #f7f6fe;
+  background: #f5f5f8;
 }
 
 .flow-note {
@@ -110,14 +110,14 @@
   padding: 14px 16px;
   border-radius: 18px;
   background: rgba(255, 255, 255, 0.55);
-  border: 1px solid rgba(53, 23, 127, 0.14);
-  color: #63559b;
+  border: 1px solid rgba(17, 17, 19, 0.12);
+  color: #5f5f66;
   font-size: 12px;
   line-height: 1.6;
 }
 
 .flow-note strong {
-  color: #35177f;
+  color: #141416;
 }
 
 @media (max-width: 1280px) {

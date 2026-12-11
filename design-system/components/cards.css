@@ -148,7 +148,7 @@
   width: 48px;
   height: 8px;
   border-radius: var(--radius-pill);
-  background: rgba(53, 23, 127, 0.10);
+  background: rgba(17, 17, 19, 0.08);
   overflow: hidden;
   flex: none;
 }
@@ -161,8 +161,12 @@
 }
 
 .card--lime {
-  background: var(--lime);
+  background: var(--lime-soft);
   color: var(--ink);
+}
+
+.card--lime .arrow {
+  background: rgba(201, 242, 92, 0.45);
 }
 
 .card--lavender {

@@ -1,31 +1,34 @@
-/* FIRST ORBIT — design tokens v0.2
-   Palette: deep violet / medium violet / light lavender / lime / white.
-   Visual direction: light lavender canvas, violet ink, lime + lavender cards,
-   large radii, pill buttons, mobile-first 390 × 844.
+/* FIRST ORBIT — design tokens v0.3
+   Palette: white / light gray surfaces, periwinkle background, black contrast,
+   violet accents, lime highlights.
+   Visual direction: light cards dominate, violet is an accent, black anchors
+   key actions, lime marks progress and success.
 */
 
 :root {
-  --bg-page: #d9dcf7;
-  --bg-app: #f7f6fe;
+  --bg-page: #c9c4f2;
+  --bg-app: #f5f5f8;
   --card: #ffffff;
-  --ink: #35177f;
-  --ink-soft: #63559b;
-  --muted: #8c84b5;
-  --line: #e4e1f4;
-  --lime: #c8f05a;
-  --lime-strong: #b5e63a;
-  --lime-soft: #eff9cc;
-  --lavender: #d9dcf7;
-  --lavender-soft: #eceefb;
-  --violet: #7c6bc6;
-  --dark: #4b2cb0;
-  --dark-2: #5a3ac0;
-  --peach: #c9bff0;
-  --blue: #b3a6e3;
-  --sand: #eceefb;
-  --danger: #d94a6a;
-  --shadow-card: 0 14px 34px rgba(53, 23, 127, 0.1);
-  --shadow-soft: 0 8px 20px rgba(53, 23, 127, 0.07);
+  --surface: #f0f0f3;
+  --ink: #141416;
+  --ink-soft: #5f5f66;
+  --muted: #8e8e96;
+  --line: #e6e6ea;
+  --lime: #c9f25c;
+  --lime-strong: #b8e83f;
+  --lime-soft: #eff9c8;
+  --lavender: #e8e6fa;
+  --lavender-soft: #f4f2fe;
+  --violet: #6c5ce7;
+  --violet-strong: #5b3df5;
+  --dark: #111113;
+  --dark-2: #1c1c20;
+  --peach: #e8e6fa;
+  --blue: #d8d4f5;
+  --sand: #ededf0;
+  --danger: #d94a5e;
+  --shadow-card: 0 14px 34px rgba(17, 17, 19, 0.08);
+  --shadow-soft: 0 8px 20px rgba(17, 17, 19, 0.06);
   --radius-xl: 32px;
   --radius-lg: 26px;
   --radius-md: 20px;
