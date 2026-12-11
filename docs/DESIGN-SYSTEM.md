@@ -612,7 +612,20 @@
 | 主推荐卡圆角 | 32 | 32 | ✅ |
 | 插图容器圆角 | 16 | 16 / 24 | ✅ |
 
-### 8.3 质量检查清单
+### 8.3 代码位置
+
+| 层 | 位置 |
+|---|---|
+| Design tokens / 基础样式 / CSS 组件 | `design-system/` |
+| CSS 入口 | `design-system/index.css` |
+| HTML 组件预览 | `design-system/preview.html` |
+| 三屏原型 | `prototype/` |
+| React 组件 | `app/src/components/` |
+| React 组件预览 | `app/` |
+
+按钮统一使用 `.ds-btn` + 变体类：`--primary` / `--secondary` / `--ghost` / `--cta` / `--summary` / `--sm` / `--block`；图标按钮使用 `.icon-btn`。
+
+### 8.4 质量检查清单
 
 - [ ] 所有插图 1:1，尺寸 48 / 56 / 64 / 72 / 80 / 96 / 120
 - [ ] 没有插图被拉伸或裁切成非正方形

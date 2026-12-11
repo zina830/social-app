@@ -1,0 +1,21 @@
+/* Square illustration primitive.
+   Always 1:1; size comes from the component using it (48 / 56 / 64 / 72 / 80 / 96 / 120). */
+
+.ds-illustration {
+  display: block;
+  flex: none;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.ds-illustration svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.ds-illustration--lg {
+  border-radius: var(--radius-lg);
+}

@@ -1,0 +1,106 @@
+/* ---------- hero ---------- */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--dark);
+  color: #fff;
+  border-radius: var(--radius-xl);
+  padding: 16px;
+  box-shadow: 0 18px 34px rgba(22, 26, 17, 0.16);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 170px;
+  height: 170px;
+  right: -52px;
+  top: -66px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(215, 237, 154, 0.38), transparent 68%);
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  right: 44px;
+  bottom: -76px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(194, 187, 234, 0.32), transparent 70%);
+}
+
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: var(--radius-pill);
+  background: rgba(215, 237, 154, 0.13);
+  color: var(--lime);
+  font-size: 10px;
+  line-height: 16px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+}
+
+.eyebrow .icon {
+  width: 16px;
+  height: 16px;
+}
+
+.hero h1 {
+  margin: 16px 0;
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 800;
+  letter-spacing: -0.6px;
+}
+
+.prompt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 48px;
+  padding: 4px 4px 4px 16px;
+  border-radius: var(--radius-pill);
+  background: #fff;
+  color: var(--ink);
+}
+
+.prompt > span:first-child {
+  flex: 1;
+  min-width: 0;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.prompt .send {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--lime);
+  color: var(--dark);
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+
+.prompt .send .icon {
+  width: 17px;
+  height: 17px;
+}
+

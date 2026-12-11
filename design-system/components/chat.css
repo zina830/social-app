@@ -1,0 +1,248 @@
+/* ---------- chat / intent screen ---------- */
+
+.chat {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  scrollbar-width: none;
+}
+
+.chat::-webkit-scrollbar {
+  display: none;
+}
+
+.date-chip {
+  align-self: center;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--muted);
+  padding: 4px 9px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid var(--line);
+}
+
+.msg {
+  display: flex;
+  align-items: flex-end;
+  gap: 7px;
+  max-width: 91%;
+}
+
+.msg .ai-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--lime);
+  color: var(--dark);
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+
+.msg .ai-avatar .icon {
+  width: 16px;
+  height: 16px;
+}
+
+.msg .bubble {
+  padding: 8px 16px;
+  border-radius: 16px;
+  border-bottom-left-radius: 8px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 24px;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid rgba(229, 232, 221, 0.7);
+}
+
+.msg.user {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.msg.user .bubble {
+  background: var(--dark);
+  color: #fff;
+  border: 0;
+  border-radius: 16px;
+  border-bottom-right-radius: 8px;
+  box-shadow: 0 10px 22px rgba(20, 24, 16, 0.16);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-left: 32px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 16px;
+  border-radius: var(--radius-pill);
+  background: var(--card);
+  border: 1px solid var(--line);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  transition: 0.18s ease;
+}
+
+.chip.active {
+  background: var(--lime);
+  border-color: var(--lime);
+  color: var(--ink);
+  box-shadow: 0 5px 12px rgba(120, 150, 40, 0.12);
+}
+
+.chip.lavender.active {
+  background: var(--lavender);
+  border-color: var(--lavender);
+}
+
+.summary-card {
+  margin-left: 32px;
+  margin-top: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 16px;
+  box-shadow: var(--shadow-card);
+}
+
+.summary-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.summary-head h3 {
+  margin: 0;
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: 800;
+  letter-spacing: -0.1px;
+}
+
+.ai-tag {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  margin-left: auto;
+  padding: 0 8px;
+  border-radius: var(--radius-pill);
+  background: var(--lime);
+  color: var(--ink);
+  font-size: 10px;
+  line-height: 16px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.summary-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.summary-row .label {
+  width: 32px;
+  flex: none;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.summary-row .value {
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.summary-row .edit {
+  margin-left: auto;
+  color: var(--muted);
+}
+
+.summary-row .edit .icon {
+  width: 16px;
+  height: 16px;
+}
+
+.summary-card .ds-btn--summary {
+  margin-top: 8px;
+}
+
+.summary-card .ds-btn--summary .icon {
+  color: var(--lime);
+}
+
+.composer {
+  flex: none;
+  padding: 8px 16px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(180deg, rgba(247, 248, 242, 0) 0%, var(--bg-app) 35%);
+}
+
+.composer .plus {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--card);
+  border: 1px solid var(--line);
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: var(--ink-soft);
+}
+
+.composer .plus .icon {
+  width: 16px;
+  height: 16px;
+}
+
+.composer .input {
+  flex: 1;
+  height: 48px;
+  padding: 0 16px;
+  border-radius: var(--radius-pill);
+  background: var(--card);
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.composer .send {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--dark);
+  color: var(--lime);
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+
+.composer .send .icon {
+  width: 16px;
+  height: 16px;
+}
+

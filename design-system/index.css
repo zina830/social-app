@@ -1,0 +1,14 @@
+/* FIRST ORBIT design system — CSS entry point.
+   Link this file from any page, or @import it from an app stylesheet.
+   All structural sizes follow an 8px grid; all illustrations are 1:1. */
+
+@import "./tokens.css";
+@import "./base.css";
+@import "./hero.css";
+@import "./components/illustration.css";
+@import "./components/button.css";
+@import "./components/cards.css";
+@import "./components/navigation.css";
+@import "./components/chat.css";
+@import "./components/match.css";
+@import "./components/feedback.css";

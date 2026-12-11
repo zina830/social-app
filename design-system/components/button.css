@@ -1,0 +1,79 @@
+/* Button primitives.
+   Sizes follow the 8px grid: 48px default, 40px compact. */
+
+.ds-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: 800;
+  color: var(--ink);
+  background: transparent;
+  cursor: pointer;
+  transition: transform 0.18s ease, opacity 0.18s ease;
+}
+
+.ds-btn:active {
+  transform: scale(0.985);
+}
+
+.ds-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.ds-btn--primary {
+  background: var(--dark);
+  color: #fff;
+}
+
+.ds-btn--secondary {
+  background: var(--card);
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.ds-btn--ghost {
+  background: transparent;
+  color: var(--ink);
+}
+
+.ds-btn--cta {
+  height: 40px;
+  padding: 0 16px;
+  font-size: 12px;
+  line-height: 16px;
+  background: var(--lime);
+  color: var(--ink);
+  box-shadow: 0 8px 16px rgba(120, 150, 40, 0.2);
+}
+
+.ds-btn--summary {
+  width: 100%;
+  background: var(--dark);
+  color: #fff;
+}
+
+.ds-btn--sm {
+  height: 40px;
+  padding: 0 16px;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.ds-btn--block {
+  width: 100%;
+}
+
+.ds-btn .icon {
+  width: 16px;
+  height: 16px;
+}
