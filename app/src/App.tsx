@@ -25,11 +25,11 @@ import {
   type SummaryRow,
 } from "./components";
 
-const yue: AvatarPerson = { label: "悦", color: "#f3c6a5" };
-const xu: AvatarPerson = { label: "序", color: "#b9d7f0" };
-const yu: AvatarPerson = { label: "雨", color: "#c2bbea" };
-const zhi: AvatarPerson = { label: "知", color: "#e8d3a8" };
-const tang: AvatarPerson = { label: "棠", color: "#d7ed9a" };
+const yue: AvatarPerson = { label: "悦", color: "#d9dcf7" };
+const xu: AvatarPerson = { label: "序", color: "#c8f05a" };
+const yu: AvatarPerson = { label: "雨", color: "#c9bff0" };
+const zhi: AvatarPerson = { label: "知", color: "#eceefb" };
+const tang: AvatarPerson = { label: "棠", color: "#b5e63a" };
 
 const activities: ActivityCardProps[] = [
   {

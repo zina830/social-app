@@ -20,7 +20,7 @@
   pointer-events: none;
   transition: 0.22s ease;
   z-index: 30;
-  box-shadow: 0 12px 26px rgba(20, 24, 16, 0.22);
+  box-shadow: 0 12px 26px rgba(53, 23, 127, 0.22);
 }
 
 .toast.show {

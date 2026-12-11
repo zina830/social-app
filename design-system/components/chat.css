@@ -58,7 +58,7 @@
   font-weight: 500;
   line-height: 24px;
   box-shadow: var(--shadow-soft);
-  border: 1px solid rgba(229, 232, 221, 0.7);
+  border: 1px solid rgba(228, 225, 244, 0.8);
 }
 
 .msg.user {
@@ -72,7 +72,7 @@
   border: 0;
   border-radius: 16px;
   border-bottom-right-radius: 8px;
-  box-shadow: 0 10px 22px rgba(20, 24, 16, 0.16);
+  box-shadow: 0 10px 22px rgba(53, 23, 127, 0.16);
 }
 
 .chips {
@@ -101,7 +101,7 @@
   background: var(--lime);
   border-color: var(--lime);
   color: var(--ink);
-  box-shadow: 0 5px 12px rgba(120, 150, 40, 0.12);
+  box-shadow: 0 5px 12px rgba(53, 23, 127, 0.12);
 }
 
 .chip.lavender.active {
@@ -195,7 +195,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  background: linear-gradient(180deg, rgba(247, 248, 242, 0) 0%, var(--bg-app) 35%);
+  background: linear-gradient(180deg, rgba(248, 247, 254, 0) 0%, var(--bg-app) 35%);
 }
 
 .composer .plus {
