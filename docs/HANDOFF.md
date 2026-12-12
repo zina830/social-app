@@ -4,7 +4,7 @@
 |---|---|
 | 快照日期 | 2026-12-11 |
 | 分支 | `main` |
-| 最近提交 | `6b07b4d` — Add S01 login and S04 profile confirmation screens |
+| 最近提交 | `52036e1` — Add Claude handoff and resume protocol |
 | 远端 | `https://github.com/zina830/social-app` |
 | 精确会话 ID | `4a6ca6b4-7053-4194-ac35-f1f092fe9119` |
 | 新会话口令 | **「FIRST ORBIT 继续」** |
@@ -107,7 +107,15 @@ python3 -m http.server 4173 --directory .
 # http://127.0.0.1:4173/prototype/login.html
 # http://127.0.0.1:4173/prototype/profile.html
 # http://127.0.0.1:4173/design-system/preview.html
+# http://127.0.0.1:4173/showcase/index.html
 ```
+
+### 整体视觉展示页
+
+- `showcase/index.html`：Hero、产品概念、流程、设计系统、AI 交互、CTA
+- `showcase/showcase.css`：展示页布局
+- `showcase/assets/`：S01–S14 关键页面截图
+- 展示页使用同一套设计系统与配色比例
 
 ---
 
@@ -135,11 +143,11 @@ npm run build
 ## 6. 最近提交
 
 ```text
+52036e1 Add Claude handoff and resume protocol
 6b07b4d Add S01 login and S04 profile confirmation screens
 2f7cef8 Add interaction design specification
 267f8ea Rework palette to white surfaces with violet and lime accents
 6fcb358 Add S06-S14 flow screens and reusable flow components
-50f6f05 Update palette to deep violet, lavender, and lime
 ```
 
 > 本文件创建时 `CLAUDE.md` / `docs/HANDOFF.md` 可能尚未提交；以 `git status` / `git log` 为准。
@@ -148,7 +156,7 @@ npm run build
 
 ## 7. 建议下一步
 
-1. **可分享公网链接**：配置 GitHub Pages，部署 `prototype/flow.html`（需要把 `prototype/` 与 `design-system/` 一起发布，或做构建目录）。
+1. **可分享公网链接**：整体视觉页已建（`showcase/index.html`）；下一步配置 GitHub Pages，把 `showcase/`、`prototype/`、`design-system/` 一起发布。
 2. **React 页面化**：用现有 React 组件重写 S01–S14，优先 S01/S04/S05/S06。
 3. **真实登录/画像**：接入真实验证码、画像保存、权限与隐私。
 4. **平台级模块**：Discover、Connections（关系图）、小圈子、多品类活动，目前只在 PRD 中，原型未建。
