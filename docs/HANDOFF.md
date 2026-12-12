@@ -103,12 +103,20 @@ FIRST ORBIT 是 AI 驱动的兴趣社交与小规模线下活动平台。Phase 1
 
 ```bash
 python3 -m http.server 4173 --directory .
+# http://127.0.0.1:4173/prototype/play.html
 # http://127.0.0.1:4173/prototype/flow.html
 # http://127.0.0.1:4173/prototype/login.html
 # http://127.0.0.1:4173/prototype/profile.html
 # http://127.0.0.1:4173/design-system/preview.html
 # http://127.0.0.1:4173/showcase/index.html
 ```
+
+### 可交互 App 启动器
+
+- `prototype/play.html`：设备框内运行 `login.html`，支持「重新开始」、跳转完整流程与视觉总览。
+- `prototype/app.js`：页面转场、chip/rating/勾选状态、Toast、合成音效与音效开关。
+- `design-system/components/motion.css`：页面进入/退出、卡片/评分/匹配环动效、音效开关样式。
+- 音效在用户首次点击后启用，可在应用内左下角随时关闭；偏好存于 localStorage。
 
 ### 整体视觉展示页
 

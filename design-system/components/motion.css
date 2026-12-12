@@ -1,0 +1,183 @@
+/* Interaction motion and prototype sound toggle. */
+
+@keyframes fo-screen-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.995);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fo-screen-out {
+  to {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.995);
+  }
+}
+
+@keyframes fo-card-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fo-chip-pop {
+  0% {
+    transform: scale(0.94);
+  }
+  60% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes fo-rating-pop {
+  0% {
+    transform: scale(0.9);
+  }
+  60% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes fo-ring-in {
+  from {
+    opacity: 0.4;
+    transform: scale(0.88);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.screen--enter {
+  animation: fo-screen-in 280ms cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+.screen--exit {
+  animation: fo-screen-out 180ms ease forwards;
+  pointer-events: none;
+}
+
+.activity-list .activity-card {
+  animation: fo-card-in 360ms cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+.activity-list .activity-card:nth-child(2) {
+  animation-delay: 40ms;
+}
+
+.activity-list .activity-card:nth-child(3) {
+  animation-delay: 80ms;
+}
+
+.activity-list .activity-card:nth-child(4) {
+  animation-delay: 120ms;
+}
+
+.chip.active {
+  animation: fo-chip-pop 220ms ease;
+}
+
+.rating-btn.active {
+  animation: fo-rating-pop 220ms ease;
+}
+
+.match-ring {
+  animation: fo-ring-in 500ms cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+.progress i,
+.mini-progress i {
+  transition: width 500ms cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+.ds-btn,
+.icon-btn,
+.chip,
+.rating-btn,
+.nav-item,
+.nav-fab,
+.list-item,
+.sound-toggle {
+  transition:
+    transform 160ms ease,
+    background-color 160ms ease,
+    color 160ms ease,
+    opacity 160ms ease;
+}
+
+.ds-btn:active,
+.icon-btn:active,
+.chip:active,
+.rating-btn:active,
+.nav-item:active,
+.nav-fab:active,
+.list-item:active,
+.sound-toggle:active {
+  transform: scale(0.97);
+}
+
+.check-box {
+  transition:
+    transform 160ms ease,
+    background-color 160ms ease,
+    color 160ms ease;
+}
+
+.check-item:active .check-box,
+.agreement:active .check-box {
+  transform: scale(0.9);
+}
+
+/* Prototype-only sound toggle, injected by app.js. */
+
+.sound-toggle {
+  position: absolute;
+  left: 16px;
+  bottom: 96px;
+  z-index: 40;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--card);
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+  box-shadow: var(--shadow-soft);
+}
+
+.sound-toggle .icon {
+  width: 18px;
+  height: 18px;
+}
+
+.sound-toggle.is-off {
+  color: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

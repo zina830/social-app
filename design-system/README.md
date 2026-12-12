@@ -10,7 +10,7 @@ design-system/
 ├── tokens.css                # 颜色、字体、间距、圆角、阴影、插图尺寸
 ├── base.css                  # reset、画布、状态栏、AppBar、Avatar、SectionHead
 ├── hero.css                  # 首页 Hero / 一句话组局入口
-├── illustrations.js          # 4 张 1:1 内联 SVG 插图（演示用）
+├── illustrations.js          # 5 张 1:1 内联 SVG 插图（演示用）
 ├── preview.html              # 组件预览页
 └── components/
     ├── illustration.css      # .ds-illustration 正方形插图容器
@@ -19,7 +19,10 @@ design-system/
     ├── navigation.css        # 底部导航 / FAB
     ├── chat.css              # 聊天气泡、chips、理解卡片、输入栏
     ├── match.css             # 主推荐卡、匹配环、备选卡、底部操作
-    └── feedback.css          # Toast、空状态
+    ├── feedback.css          # Toast、空状态
+    ├── flow.css              # 时间线、清单、列表、评分、记忆卡、信用卡、安全卡
+    ├── auth.css              # 登录 / 表单 / 画像表单行
+    └── motion.css            # 页面转场、动效、音效开关
 ```
 
 ## 使用方式
@@ -83,6 +86,7 @@ HTML / 任意框架：
 | 底部操作 | `.bottom-actions` |
 | 登录 / 表单 | `.auth-content`、`.auth-brand`、`.field`、`.field-input`、`.field-code`、`.agreement`、`.auth-note` |
 | 画像表单行 | `.form-row`、`.form-label`、`.form-value`、`.form-edit` |
+| 动效 / 音效 | `.screen--enter`、`.screen--exit`、`.sound-toggle` |
 | 正方形插图 | `.ds-illustration`（默认 16px 圆角）、`.ds-illustration--lg`（24px 圆角） |
 
 ## 插图注入（演示）

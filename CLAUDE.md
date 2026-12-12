@@ -38,6 +38,7 @@ claude --resume  # 选择历史会话
 | `docs/INTERACTION-DESIGN.md` | 交互设计：导航、状态、AI 交互、逐页规格、埋点 |
 | `docs/HANDOFF.md` | 交接快照与恢复说明 |
 | `showcase/index.html` | 整体视觉展示页：Hero、概念、流程、设计系统、AI |
+| `prototype/play.html` | 可交互 App 启动器：设备框内运行 S01–S14，支持重新开始 |
 | `prototype/flow.html` | S01–S14 完整流程总览 |
 | `design-system/preview.html` | 组件视觉预览 |
 
