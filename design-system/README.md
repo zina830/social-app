@@ -20,7 +20,7 @@ design-system/
     ├── chat.css              # 聊天气泡、chips、理解卡片、输入栏
     ├── match.css             # 主推荐卡、匹配环、备选卡、底部操作
     ├── feedback.css          # Toast、空状态
-    ├── flow.css              # 时间线、清单、列表、评分、记忆卡、信用卡、安全卡
+    ├── flow.css              # 时间线、清单、列表、评分、记忆卡、信用卡、安全卡、开关、筛选
     ├── auth.css              # 登录 / 表单 / 画像表单行
     └── motion.css            # 页面转场、动效、音效开关
 ```
@@ -39,7 +39,7 @@ HTML / 任意框架：
 @import "../design-system/index.css";
 ```
 
-当前 `prototype/styles.css` 已经只保留展示页样式，并通过 `@import` 引入本设计系统；3 张原型页面不需要改 HTML。
+当前 `prototype/styles.css` 已经只保留展示页样式，并通过 `@import` 引入本设计系统；S01–S21 原型页面不需要改 HTML。
 
 ## 核心规范
 
@@ -74,7 +74,10 @@ HTML / 任意框架：
 | 统计卡 | `.stat-grid`、`.stat-grid--3`、`.stat` |
 | 时间线 | `.timeline`、`.timeline-item`、`.timeline-time`、`.timeline-body` |
 | 清单 | `.check-list`、`.check-item`、`.check-box` |
-| 列表 | `.list`、`.list-item`、`.list-icon`、`.list-thumb`、`.list-body`、`.list-title`、`.list-sub`、`.list-chevron` |
+| 列表 | `.list`、`.list-item`、`.list-icon`、`.list-thumb`、`.list-body`、`.list-title`、`.list-sub`、`.list-chevron`、`.list-time` |
+| 通知 / 会话 | `.message-meta`、`.message-time`、`.unread-dot` |
+| 设置开关 | `.switch`、`.switch.is-on` |
+| 筛选行 | `.filter-row` + `.chip` |
 | 评分 | `.rating`、`.rating-btn` |
 | 状态 | `.status-chip`、`.status-chip--done`、`.status-chip--pending` |
 | 邀请进度 | `.invite-progress`、`.invite-number`、`.invite-meta`、`.candidate-list`、`.candidate-item` |
@@ -108,10 +111,12 @@ HTML / 任意框架：
 design-system/preview.html
 ```
 
-或打开三屏原型：
+或打开完整原型：
 
 ```
-prototype/index.html
+prototype/play.html     # 可交互 App（S01–S21）
+prototype/flow.html     # S01–S21 全流程总览
+prototype/index.html    # 三屏核心界面
 ```
 
 ## React
@@ -124,4 +129,4 @@ npm install
 npm run dev
 ```
 
-`app/` 目前是组件库 + 组件预览页，不是完整业务应用；后续可在其上搭 S02–S14 页面。
+`app/` 目前是组件库 + 组件预览页，不是完整业务应用；后续可在其上搭 S02–S21 页面。

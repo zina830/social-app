@@ -2,9 +2,10 @@
 
 | 项目 | 内容 |
 |---|---|
-| 快照日期 | 2026-12-11 |
+| 快照日期 | 2026-12-12 |
 | 分支 | `main` |
-| 最近提交 | `52036e1` — Add Claude handoff and resume protocol |
+| 最近提交 | `5528b2c` — Add S15-S21 support screens and history-aware navigation |
+| 工作区 | 干净；`main` 领先 `origin/main` 2 个提交 |
 | 远端 | `https://github.com/zina830/social-app` |
 | 精确会话 ID | `4a6ca6b4-7053-4194-ac35-f1f092fe9119` |
 | 新会话口令 | **「FIRST ORBIT 继续」** |
@@ -33,7 +34,7 @@ FIRST ORBIT 是 AI 驱动的兴趣社交与小规模线下活动平台。Phase 1
 | `docs/PRD.md` | ✅ | 平台级 PRD：画像、匹配、活动、关系、AI Agent、安全、商业化、路线图 |
 | `docs/MVP-PHASE1.md` | ✅ | Phase 1 轻徒步详细规格：14 页、数据、业务规则、验收 |
 | `docs/DESIGN-SYSTEM.md` | ✅ | 设计规范：8px 网格、1:1 插图、配色比例、组件、无障碍 |
-| `docs/INTERACTION-DESIGN.md` | ✅ | 交互设计：导航、全局状态、AI 交互、S01–S14 逐页、状态机、埋点 |
+| `docs/INTERACTION-DESIGN.md` | ✅ | 交互设计：导航、全局状态、AI 交互、S01–S21 逐页、返回规则、状态机、埋点 |
 | `CLAUDE.md` | ✅ | 项目工作约定与恢复口令 |
 | `docs/HANDOFF.md` | ✅ | 本文件 |
 
@@ -54,7 +55,7 @@ FIRST ORBIT 是 AI 驱动的兴趣社交与小规模线下活动平台。Phase 1
   - `match.css`：主推荐卡、匹配环、备选卡
   - `navigation.css`：底部导航 / FAB
   - `feedback.css`：Toast、空状态
-  - `flow.css`：面板、统计、时间线、清单、列表、评分、邀请进度、活动群头、地图、记忆卡、信用卡、安全卡、底部操作
+  - `flow.css`：面板、统计、时间线、清单、列表、评分、邀请进度、活动群头、地图、记忆卡、信用卡、安全卡、底部操作、设置开关、消息未读、筛选行
   - `auth.css`：登录/表单、画像表单行
 - `preview.html`：组件视觉预览
 - `README.md`：类名与使用方式
@@ -80,7 +81,7 @@ FIRST ORBIT 是 AI 驱动的兴趣社交与小规模线下活动平台。Phase 1
 | 页面 | 文件 | 说明 |
 |---|---|---|
 | S01 登录 | `login.html` | 演示验证码 `1234`，进入首页 |
-| S02 首页 | `home.html` | 4 个平行活动 |
+| S02 首页 | `home.html` | 4 个平行活动；铃铛 → S15，查看全部 → S16，活动卡 → S17 |
 | S03 一句话组局 | `intent.html` | 对话 + 理解卡片，开始匹配 → S04 |
 | S04 画像确认 | `profile.html` | AI 画像、逐项编辑；保存/跳过 → S05 |
 | S05 匹配结果 | `match.html` | 1 主推荐 + 3 备选；查看草案 → S06 |
@@ -91,13 +92,21 @@ FIRST ORBIT 是 AI 驱动的兴趣社交与小规模线下活动平台。Phase 1
 | S10 签到 | `checkin.html` | 正方形地图；我已到达 → S11 |
 | S11 反馈 | `feedback.html` | 3 个轻量问题；提交 → S12 |
 | S12 记忆卡 | `memory.html` | 行程回顾 + 下次推荐 |
-| S13 我的 | `me.html` | 信用分/历史/设置；我的画像 → S04，安全中心 → S14，退出登录 → S01 |
+| S13 我的 | `me.html` | 信用分卡 → S20，设置 → S19，我的画像 → S04，安全中心 → S14 |
 | S14 安全中心 | `safety.html` | 110/120、紧急联系人、举报/拉黑 |
+| S15 通知 | `notifications.html` | 今天/更早分组、未读圆点；行前提醒/邀请/成团/信用分 |
+| S16 活动列表 | `activities.html` | 6 个活动 + 全部/周六/周日/轻松/中等筛选 |
+| S17 活动详情 | `activity.html` | 发起人、同行者、路线节点、收藏/进入活动群 |
+| S18 消息 | `messages.html` | 活动群、Zina AI、邀请、系统通知 |
+| S19 设置 | `settings.html` | 4 个通知开关、隐私安全、信用分、退出登录 |
+| S20 信用分 | `credit.html` | 105 分、记录、规则、申诉 |
+| S21 活动邀请 | `invitation.html` | 林悦邀请；接受 → S08 |
 
-- 完整流程总览：`prototype/flow.html`（S01–S14）
+- 完整流程总览：`prototype/flow.html`（S01–S21）
 - 三屏展示：`prototype/index.html`
 - 原型共享样式：`prototype/styles.css`（引入设计系统 + 展示页样式）
-- 原型交互脚本：`prototype/app.js`（chip、rating、Toast）
+- 原型交互脚本：`prototype/app.js`（chip、rating、Toast、页面转场、音效、返回、筛选、开关）
+- 返回逻辑：仅当来源页属于 `prototype/` 且有历史时 `history.back()`；否则回到链接声明的上级页，避免直接打开二级页时退到空白页。
 
 ### 本地预览
 
@@ -114,7 +123,7 @@ python3 -m http.server 4173 --directory .
 ### 可交互 App 启动器
 
 - `prototype/play.html`：设备框内运行 `login.html`，支持「重新开始」、跳转完整流程与视觉总览。
-- `prototype/app.js`：页面转场、chip/rating/勾选状态、Toast、合成音效与音效开关。
+- `prototype/app.js`：页面转场、chip/rating/勾选状态、Toast、合成音效与音效开关、历史感知返回、设置开关、活动筛选。
 - `design-system/components/motion.css`：页面进入/退出、卡片/评分/匹配环动效、音效开关样式。
 - 音效在用户首次点击后启用，可在应用内左下角随时关闭；偏好存于 localStorage。
 
@@ -144,32 +153,33 @@ npm run build
 
 - 上次构建通过：`tsc -b && vite build`。
 - 本机未全局安装 Node；此前使用 `/tmp/node-v22.12.0-darwin-arm64` 的临时 Node，重启后可能不存在。
-- 当前 React 侧只有组件库与组件预览，**尚未把 S01–S14 页面用 React 重写**。
+- 当前 React 侧只有组件库与组件预览，**尚未把 S01–S21 页面用 React 重写**。
 
 ---
 
 ## 6. 最近提交
 
 ```text
+5528b2c Add S15-S21 support screens and history-aware navigation
+02f4c4e Add interactive app prototype with motion and audio
+a687afa Add overall visual showcase page
 52036e1 Add Claude handoff and resume protocol
 6b07b4d Add S01 login and S04 profile confirmation screens
-2f7cef8 Add interaction design specification
-267f8ea Rework palette to white surfaces with violet and lime accents
-6fcb358 Add S06-S14 flow screens and reusable flow components
 ```
 
-> 本文件创建时 `CLAUDE.md` / `docs/HANDOFF.md` 可能尚未提交；以 `git status` / `git log` 为准。
+> 工作区干净；S15–S21 已提交，等待推送。
 
 ---
 
 ## 7. 建议下一步
 
-1. **可分享公网链接**：整体视觉页已建（`showcase/index.html`）；下一步配置 GitHub Pages，把 `showcase/`、`prototype/`、`design-system/` 一起发布。
-2. **React 页面化**：用现有 React 组件重写 S01–S14，优先 S01/S04/S05/S06。
-3. **真实登录/画像**：接入真实验证码、画像保存、权限与隐私。
-4. **平台级模块**：Discover、Connections（关系图）、小圈子、多品类活动，目前只在 PRD 中，原型未建。
-5. **交互细节**：补 S06 滚动、S07 实时状态、S08 消息重发、S10 位置授权、S11 表单校验的真实现。
-6. **测试**：iOS Safari / 微信内置浏览器 / Android Chrome；无障碍与减少动效。
+1. **推送当前状态**：`5528b2c` 与 `02f4c4e` 均未推送；`main` 领先 `origin/main` 2 个提交，建议使用 SOCKS5 代理推送。
+2. **可分享公网链接**：整体视觉页已建（`showcase/index.html`）；下一步配置 GitHub Pages，把 `showcase/`、`prototype/`、`design-system/` 一起发布。
+3. **React 页面化**：用现有 React 组件重写 S01–S21，优先 S01/S04/S05/S06。
+4. **真实登录/画像**：接入真实验证码、画像保存、权限与隐私。
+5. **平台级模块**：Discover、Connections（关系图）、小圈子、多品类活动，目前只在 PRD 中，原型未建。
+6. **交互细节**：补 S06 滚动、S07 实时状态、S08 消息重发、S10 位置授权、S11 表单校验的真实现。
+7. **测试**：iOS Safari / 微信内置浏览器 / Android Chrome；无障碍与减少动效。
 
 ---
 

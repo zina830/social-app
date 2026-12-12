@@ -86,6 +86,15 @@
     }
   }
 
+  // Only use browser history when the previous page belongs to the prototype.
+  // A deep link opened in a fresh tab has no in-app history, so back falls
+  // back to the parent declared on the link.
+  function cameFromPrototype() {
+    if (window.history.length < 2) return false;
+    var referrer = document.referrer || "";
+    return referrer.indexOf("/prototype/") !== -1;
+  }
+
   // Unlock audio on the first gesture (browser autoplay rules).
   document.addEventListener("pointerdown", function () {
     ensureAudio();
@@ -98,8 +107,10 @@
       if (!chip || !group.contains(chip)) return;
       group.querySelectorAll(".chip").forEach(function (item) {
         item.classList.remove("active");
+        item.setAttribute("aria-pressed", "false");
       });
       chip.classList.add("active");
+      chip.setAttribute("aria-pressed", "true");
       playSelect();
       haptic(8);
     });
@@ -135,6 +146,86 @@
       if (!box) return;
       box.classList.toggle("is-checked");
       playSelect();
+    });
+  });
+
+  // Back buttons: use real history when possible, fall back to the declared parent.
+  document.addEventListener("click", function (event) {
+    var back = event.target.closest("[data-back]");
+    if (!back) return;
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    event.stopPropagation();
+    playTransition();
+    var screen = document.querySelector(".screen");
+    if (screen) {
+      screen.classList.remove("screen--enter");
+      screen.classList.add("screen--exit");
+    }
+    var fallback = back.getAttribute("href") || "home.html";
+    window.setTimeout(function () {
+      if (cameFromPrototype()) {
+        window.history.back();
+      } else {
+        window.location.href = fallback;
+      }
+    }, 160);
+  }, true);
+
+  // The leading app bar link labelled "返回" is the back arrow.
+  document
+    .querySelectorAll(".appbar a.icon-btn[href][aria-label='返回']")
+    .forEach(function (link) {
+      if (!link.hasAttribute("data-back")) link.setAttribute("data-back", "");
+    });
+
+  // Settings switches.
+  document.querySelectorAll(".switch").forEach(function (sw) {
+    sw.addEventListener("click", function (event) {
+      event.stopPropagation();
+      var on = !sw.classList.contains("is-on");
+      sw.classList.toggle("is-on", on);
+      sw.setAttribute("aria-pressed", on ? "true" : "false");
+      sw.setAttribute("aria-checked", on ? "true" : "false");
+      playSelect();
+      haptic(6);
+    });
+  });
+
+  // Tapping the tab you are already on scrolls back to the top instead of
+  // pushing another copy of the page into history.
+  document.querySelectorAll(".bottom-nav .nav-item.active").forEach(function (item) {
+    item.addEventListener("click", function (event) {
+      event.preventDefault();
+      var content = document.querySelector(".content");
+      if (content && content.scrollTo) {
+        content.scrollTo({ top: 0, behavior: "smooth" });
+      } else if (content) {
+        content.scrollTop = 0;
+      }
+      playTap();
+    });
+  });
+
+  // Activity filters (activities.html).
+  document.querySelectorAll("[data-filter-group]").forEach(function (group) {
+    group.addEventListener("click", function (event) {
+      var chip = event.target.closest(".chip");
+      if (!chip) return;
+      group.querySelectorAll(".chip").forEach(function (item) {
+        item.classList.remove("active");
+        item.setAttribute("aria-pressed", "false");
+      });
+      chip.classList.add("active");
+      chip.setAttribute("aria-pressed", "true");
+      var filter = chip.getAttribute("data-filter") || "all";
+      document.querySelectorAll("[data-filter-item]").forEach(function (card) {
+        var tags = (card.getAttribute("data-tags") || "").split(/\s+/);
+        card.hidden =
+          filter !== "all" && tags.indexOf(filter) === -1;
+      });
+      playSelect();
+      haptic(6);
     });
   });
 

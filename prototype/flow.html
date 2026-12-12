@@ -13,7 +13,8 @@
     <p>
       S01 登录 → S02 首页 → S03 一句话组局 → S04 画像确认 → S05 匹配结果 →
       S06 活动草案 → S07 邀请成团 → S08 活动群 → S09 行前确认 → S10 签到 →
-      S11 反馈 → S12 记忆卡。S13 / S14 为账户与安全页。
+      S11 反馈 → S12 记忆卡。S13 / S14 为账户与安全页；S15–S21 补齐通知、活动发现、
+      活动详情、消息、设置、信用分与邀请确认，让底部标签、返回与二级页跳转更接近真实 App。
     </p>
   </header>
 
@@ -89,11 +90,61 @@
     </figure>
   </main>
 
+  <section style="margin-top:56px;">
+    <header class="showroom-head">
+      <p class="kicker">SUPPORTING SCREENS · S15–S21</p>
+      <h1>补齐二级页、底部标签与返回链路。</h1>
+      <p>
+        从首页铃铛进入通知，从“查看全部”进入活动列表，从活动卡进入详情；消息标签聚合活动群、AI 与邀请；
+        我的页承载信用分与设置；邀请确认最终回到活动群。二级页的返回优先使用浏览器历史，没有历史时才回到声明的上级页面。
+      </p>
+    </header>
+
+    <div class="flow-grid">
+      <figure class="device-wrap">
+        <figcaption><strong>S15</strong> 通知 <span>行前 / 邀请 / 信用</span></figcaption>
+        <div class="device"><iframe src="notifications.html" title="S15 通知"></iframe></div>
+      </figure>
+
+      <figure class="device-wrap">
+        <figcaption><strong>S16</strong> 活动列表 <span>筛选 + 发现</span></figcaption>
+        <div class="device"><iframe src="activities.html" title="S16 活动列表"></iframe></div>
+      </figure>
+
+      <figure class="device-wrap">
+        <figcaption><strong>S17</strong> 活动详情 <span>发起人 / 同行 / 路线</span></figcaption>
+        <div class="device"><iframe src="activity.html" title="S17 活动详情"></iframe></div>
+      </figure>
+
+      <figure class="device-wrap">
+        <figcaption><strong>S18</strong> 消息 <span>活动群 / AI / 邀请</span></figcaption>
+        <div class="device"><iframe src="messages.html" title="S18 消息"></iframe></div>
+      </figure>
+
+      <figure class="device-wrap">
+        <figcaption><strong>S19</strong> 设置 <span>通知 / 隐私 / 账号</span></figcaption>
+        <div class="device"><iframe src="settings.html" title="S19 设置"></iframe></div>
+      </figure>
+
+      <figure class="device-wrap">
+        <figcaption><strong>S20</strong> 信用分 <span>记录 / 规则 / 申诉</span></figcaption>
+        <div class="device"><iframe src="credit.html" title="S20 信用分"></iframe></div>
+      </figure>
+
+      <figure class="device-wrap">
+        <figcaption><strong>S21</strong> 活动邀请 <span>确认后进入活动群</span></figcaption>
+        <div class="device"><iframe src="invitation.html" title="S21 活动邀请"></iframe></div>
+      </figure>
+    </div>
+  </section>
+
   <p class="flow-note">
-    <strong>演示路径：</strong>S01 点击“进入 FIRST ORBIT” → S02 → S03 点击“开始匹配” → S04 点击“保存并匹配” →
+    <strong>主演示路径：</strong>S01 点击“进入 FIRST ORBIT” → S02 → S03 点击“开始匹配” → S04 点击“保存并匹配” →
     S05 点击“查看草案” → S06 点击“确认并邀请” → S07 点击“模拟沈知接受” → S08 点击“行前确认” →
     S09 点击“我会准时参加” → S10 点击“我已到达” → S11 点击“提交反馈” → S12 查看记忆卡 → S13 / S14。
-    <br /><strong>可交互体验：</strong><a href="play.html">play.html</a>（含页面转场与音效）。
+    <br /><strong>补充链路：</strong>首页铃铛 → S15 通知 → S21 邀请 → S08 活动群；首页“查看全部” → S16 活动列表 → S17 活动详情；
+    底部标签在 S02 / S16 / S18 / S13 之间切换；我的页 → S20 信用分 / S19 设置。
+    <br /><strong>可交互体验：</strong><a href="play.html">play.html</a>（含页面转场、返回逻辑与音效）。
   </p>
 </body>
 </html>

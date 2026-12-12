@@ -26,7 +26,7 @@ claude --resume  # 选择历史会话
 
 - **FIRST ORBIT**：AI 驱动的兴趣社交与小规模线下活动平台。Phase 1 为杭州周末轻徒步演示 MVP。
 - 产品流程：登录 → 首页 → 一句话组局 → 画像确认 → 匹配 → 活动草案 → 邀请成团 → 活动群 → 行前确认 → 签到 → 反馈 → 记忆卡。
-- 当前原型覆盖 **S01–S14**，React 组件库在 `app/`，设计系统在 `design-system/`。
+- 当前原型覆盖 **S01–S21**，React 组件库在 `app/`，设计系统在 `design-system/`。
 
 ## 关键文档
 
@@ -38,8 +38,8 @@ claude --resume  # 选择历史会话
 | `docs/INTERACTION-DESIGN.md` | 交互设计：导航、状态、AI 交互、逐页规格、埋点 |
 | `docs/HANDOFF.md` | 交接快照与恢复说明 |
 | `showcase/index.html` | 整体视觉展示页：Hero、概念、流程、设计系统、AI |
-| `prototype/play.html` | 可交互 App 启动器：设备框内运行 S01–S14，支持重新开始 |
-| `prototype/flow.html` | S01–S14 完整流程总览 |
+| `prototype/play.html` | 可交互 App 启动器：设备框内运行 S01–S21，支持重新开始 |
+| `prototype/flow.html` | S01–S21 完整流程总览 |
 | `design-system/preview.html` | 组件视觉预览 |
 
 ## 设计约束
