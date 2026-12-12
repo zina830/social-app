@@ -37,6 +37,7 @@ claude --resume  # 选择历史会话
 | `docs/DESIGN-SYSTEM.md` | 设计规范：8px 网格、1:1 插图、颜色比例、组件 |
 | `docs/INTERACTION-DESIGN.md` | 交互设计：导航、状态、AI 交互、逐页规格、埋点 |
 | `docs/HANDOFF.md` | 交接快照与恢复说明 |
+| `index.html` | 项目主页：案例概览、项目元信息、关键界面与原型入口 |
 | `showcase/index.html` | 整体视觉展示页：Hero、概念、流程、设计系统、AI |
 | `prototype/play.html` | 可交互 App 启动器：设备框内运行 S01–S21，支持重新开始 |
 | `prototype/flow.html` | S01–S21 完整流程总览 |

@@ -5,7 +5,7 @@
 | 快照日期 | 2026-12-12 |
 | 分支 | `main` |
 | 最近功能提交 | `0098b40` — Add S15-S21 support screens and history-aware navigation |
-| 工作区 | 干净；`main` 领先 `origin/main` 3 个提交 |
+| 工作区 | 干净；`main` 领先 `origin/main` 4 个提交 |
 | 远端 | `https://github.com/zina830/social-app` |
 | 精确会话 ID | `4a6ca6b4-7053-4194-ac35-f1f092fe9119` |
 | 新会话口令 | **「FIRST ORBIT 继续」** |
@@ -127,6 +127,12 @@ python3 -m http.server 4173 --directory .
 - `design-system/components/motion.css`：页面进入/退出、卡片/评分/匹配环动效、音效开关样式。
 - 音效在用户首次点击后启用，可在应用内左下角随时关闭；偏好存于 localStorage。
 
+### 项目主页
+
+- `index.html`：案例概览、项目元信息、关键界面、交互/设计系统与原型入口
+- `site.css`：项目主页专用布局（复用 `showcase/showcase.css` 与设计系统）
+- 可作为作品集/申请用网页，也可作为 GitHub Pages 首页
+
 ### 整体视觉展示页
 
 - `showcase/index.html`：Hero、产品概念、流程、设计系统、AI 交互、CTA
@@ -167,13 +173,13 @@ a687afa Add overall visual showcase page
 6b07b4d Add S01 login and S04 profile confirmation screens
 ```
 
-> 工作区干净；S15–S21 已提交，等待推送。
+> 工作区干净；项目主页与 S15–S21 已提交，等待推送。
 
 ---
 
 ## 7. 建议下一步
 
-1. **推送当前状态**：`main` 领先 `origin/main` 3 个提交（功能提交 `0098b40`、本快照提交、`02f4c4e`），均未推送；建议使用 SOCKS5 代理推送。
+1. **推送当前状态**：`main` 领先 `origin/main` 4 个提交（项目主页、`0098b40`、上一快照提交、`02f4c4e`），均未推送；建议使用 SOCKS5 代理推送。
 2. **可分享公网链接**：整体视觉页已建（`showcase/index.html`）；下一步配置 GitHub Pages，把 `showcase/`、`prototype/`、`design-system/` 一起发布。
 3. **React 页面化**：用现有 React 组件重写 S01–S21，优先 S01/S04/S05/S06。
 4. **真实登录/画像**：接入真实验证码、画像保存、权限与隐私。
